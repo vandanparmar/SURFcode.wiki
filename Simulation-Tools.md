@@ -34,8 +34,10 @@ Initial conditions are randomised upon initialisation, however can be set manual
     example.setx0([x0_1,x0_2,...,x0_n])
 
 ### Getting values
+    
     example.get_x(time)
 to get an individual x value.
+
     example.get_y(time)
 to get an individual y value.
 
@@ -74,8 +76,10 @@ Initial conditions are randomised upon initialisation, however can be set manual
     example.setx0([x0_1,x0_2,...,x0_n])
 
 ### Getting values
+    
     example.get_x(k)
 to get an individual x value.
+    
     example.get_y(k)
 to get an individual y value.
 
