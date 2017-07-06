@@ -70,7 +70,7 @@ To plot just x or y,
     example = simulate_disc(n,n0,nu)
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
-### Setting matrices.
+### Setting matrices
     example.setABC(A,C,B)
 to set A, C and B respectively. B and C are optional.
 
