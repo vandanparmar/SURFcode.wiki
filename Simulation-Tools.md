@@ -1,4 +1,4 @@
-Tools for carrying out simulations.
+Tools for carrying out [continuous](#continuous-simulation) and [discrete](#discrete-simulation) simulations.
 
 # Continuous Simulation
 ---
