@@ -18,6 +18,7 @@ to set just C.
 
 ## Setting initial conditions
 Initial conditions are randomised upon initialisation, however can be set manually,
+
     example.setx0([x0_1,x0_2,...,x0_n])
 
 ## Getting values
