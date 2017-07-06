@@ -12,7 +12,7 @@ Current dependencies:
 - json
 
 ### GUI
-To use the GUI, open force_layout in a browser (preferrably chrome). Click to add a node, click and drag from one node to another to create links. Click download when done. The downloaded .json file can be imported into python using,
+To use the GUI, open `force_layout.html` in a browser (preferrably chrome). Click to add a node, click and drag from one node to another to create links. Click download when done. The downloaded `.json` file can be imported into python using,
 
     example1 = gt.load_from_file('filename.json')
 ### Loading
