@@ -10,6 +10,7 @@ Current dependencies:
 - matplotlib
 - graph_tools
 - networkx
+- json
 
 ## Continuous Simulation
 ---
