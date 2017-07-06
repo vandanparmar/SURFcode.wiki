@@ -7,13 +7,13 @@ Tools for carrying out simulations.
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
 ## Setting matrices.
-   example.setABC(A,C,B)
+    example.setABC(A,C,B)
 to set A, C and B respectively. B and C are optional.
-   example.setA(A)
+    example.setA(A)
 to set just A.
-   example.setB(B)
+    example.setB(B)
 to set just B.
-   example.setC(C)
+    example.setC(C)
 to set just C.
 
 ## Setting initial conditions
@@ -21,9 +21,9 @@ Initial conditions are randomised upon initialisation, however can be set manual
     example.setx0([x0_1,x0_2,...,x0_n])
 
 ## Getting values
-   example.get_x(time)
+    example.get_x(time)
 to get an individual x value.
-   example.get_y(time)
+    example.get_y(time)
 to get an individual y value.
 
 ## Plotting
