@@ -21,12 +21,21 @@ where n is the dimension of the state, n0 is the number of outputs and nu the nu
 ### Setting matrices
     example.setABC(A,C,B)
 to set A, C and B respectively. B and C are optional.
+
+To set any of the three individually,
+ 
     example.setA(A)
-to set just A.
     example.setB(B)
-to set just B.
     example.setC(C)
-to set just C.
+
+Random matrices can be generated using,
+
+    random_mat(a,b)
+for a random a x b matrix.
+
+    random_nsd(n)
+for a random n x n negative semi-definite matrix.
+
 
 ### Setting initial conditions
 Initial conditions are randomised upon initialisation, however can be set manually,
@@ -63,12 +72,20 @@ where n is the dimension of the state, n0 is the number of outputs and nu the nu
 ### Setting matrices.
     example.setABC(A,C,B)
 to set A, C and B respectively. B and C are optional.
+
+To set any of the three individually,
+ 
     example.setA(A)
-to set just A.
     example.setB(B)
-to set just B.
     example.setC(C)
-to set just C.
+
+Random matrices can be generated using,
+
+    random_mat(a,b)
+for a random a x b matrix.
+
+    random_unit(n)
+for a random n x n matrix with eigenvalues in the unit circle.
 
 ### Setting initial conditions
 Initial conditions are randomised upon initialisation, however can be set manually,
