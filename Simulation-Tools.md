@@ -1,6 +1,17 @@
-Tools for carrying out [continuous](#continuous-simulation) and [discrete](#discrete-simulation) simulations.
+Tools for carrying out [continuous](##continuous-simulation) and [discrete](##discrete-simulation) simulations.
 
-# Continuous Simulation
+To utilise, in a new python file start with,
+    
+    from simulation_tools import *
+
+Current dependencies:
+- numpy
+- scipy
+- matplotlib
+- graph_tools
+- networkx
+
+## Continuous Simulation
 ---
 ### Initialise
     example = simulate_cont(n,n0,nu)
@@ -41,9 +52,9 @@ To plot just x or y,
     example.plot_y([start_time,end_time])
 
 
-# Discrete Simulation
+## Discrete Simulation
 ---
-    example = simulate_cont(n,n0,nu)
+    example = simulate_disc(n,n0,nu)
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
 ### Setting matrices.
