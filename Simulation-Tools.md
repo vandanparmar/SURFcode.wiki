@@ -2,11 +2,11 @@ Tools for carrying out [continuous](#continuous-simulation) and [discrete](#disc
 
 # Continuous Simulation
 ---
-## Initialise
+### Initialise
     example = simulate_cont(n,n0,nu)
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
-## Setting matrices.
+### Setting matrices
     example.setABC(A,C,B)
 to set A, C and B respectively. B and C are optional.
     example.setA(A)
@@ -16,18 +16,18 @@ to set just B.
     example.setC(C)
 to set just C.
 
-## Setting initial conditions
+### Setting initial conditions
 Initial conditions are randomised upon initialisation, however can be set manually,
 
     example.setx0([x0_1,x0_2,...,x0_n])
 
-## Getting values
+### Getting values
     example.get_x(time)
 to get an individual x value.
     example.get_y(time)
 to get an individual y value.
 
-## Plotting
+### Plotting
 Set the number of points to plot in a given range,
 
     example.set_plot_points(points)
@@ -46,7 +46,7 @@ To plot just x or y,
     example = simulate_cont(n,n0,nu)
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
-## Setting matrices.
+### Setting matrices.
     example.setABC(A,C,B)
 to set A, C and B respectively. B and C are optional.
     example.setA(A)
@@ -56,18 +56,18 @@ to set just B.
     example.setC(C)
 to set just C.
 
-## Setting initial conditions
+### Setting initial conditions
 Initial conditions are randomised upon initialisation, however can be set manually,
 
     example.setx0([x0_1,x0_2,...,x0_n])
 
-## Getting values
+### Getting values
     example.get_x(k)
 to get an individual x value.
     example.get_y(k)
 to get an individual y value.
 
-## Plotting
+### Plotting
 To plot both x and y sharing x-axis,
 
     example.plot([start_k,end_k])
