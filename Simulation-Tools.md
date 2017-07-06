@@ -2,7 +2,7 @@ Tools for carrying out [continuous](#continuous-simulation) and [discrete](#disc
 
 To utilise, in a new python file start with,
     
-    from simulation_tools import *
+    import sim_tools as st
 
 Current dependencies:
 - numpy
@@ -15,7 +15,7 @@ Current dependencies:
 ## Continuous Simulation
 
 ### Initialise
-    example = simulate_cont(n,n0,nu)
+    example = st.simulate_cont(n,n0,nu)
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
 ### Setting matrices
@@ -30,10 +30,10 @@ To set any of the three individually,
 
 Random matrices can be generated using,
 
-    random_mat(a,b)
+    st.random_mat(a,b)
 for a random a x b matrix.
 
-    random_nsd(n)
+    st.random_nsd(n)
 for a random n x n negative semi-definite matrix.
 
 
@@ -67,7 +67,7 @@ To plot just x or y,
 ## Discrete Simulation
 
 ### Initialise
-    example = simulate_disc(n,n0,nu)
+    example = st.simulate_disc(n,n0,nu)
 where n is the dimension of the state, n0 is the number of outputs and nu the number of inputs. All 3 are optional, given n, all three will be set to random matrices. Given nothing requires matrices to be set using setABC.
 
 ### Setting matrices
@@ -82,10 +82,10 @@ To set any of the three individually,
 
 Random matrices can be generated using,
 
-    random_mat(a,b)
+    st.random_mat(a,b)
 for a random a x b matrix.
 
-    random_unit(n)
+    st.random_unit(n)
 for a random n x n matrix with eigenvalues in the unit circle.
 
 ### Setting initial conditions
