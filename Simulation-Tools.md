@@ -17,23 +17,25 @@ Current dependencies:
 ### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Continuous)
 - _st.simulate_cont_
 ### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
-- setABC(A,C,B)
-- setA(A)
-- setB(B)
-- setC(C)
-- setx0(x0)
-- _st.random_mat(a,b)_
-- _st.random_nsd(n)_
+- setABC
+- setA
+- setB
+- setC
+- setx0
+- _st.random_mat_
+- _st.random_nsd_
 
 ### [Getting Values](https://github.com/vandanparmar/SURFcode/wiki/Getting-Continuous-Values)
-- get_x(time)
-- get_y(time)
-- get_C_dim()
+- get_x
+- get_y
+- get_C_dim
 ### [Plotting and Saving](https://github.com/vandanparmar/SURFcode/wiki/Plotting-and-Saving-Continuous-Simulations)
-- set_plot_points(points)
-- plot([start_time,end_time])
-- plot_x([start_time,end_time])
-- plot_y([start_time,end_time])
+- set_plot_points(
+- plot
+- plot_x
+- plot_y
+- save_state
+- save_output
 ## Discrete Simulation
 
 ### Initialise
