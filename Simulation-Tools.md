@@ -16,7 +16,7 @@ Current dependencies:
 
 ### [Initialise](/Initialise-Continuous)
 - _st.simulate_cont_
-### Setting matrices
+### [Setting matrices](/Setting-Continuous-Matrices)
 - setABC(A,C,B)
 - setA(A)
 - setB(B)
@@ -25,10 +25,10 @@ Current dependencies:
 - _st.random_mat(a,b)_
 - _st.random_nsd(n)_
 
-### Getting values
+### [Getting Values](/Getting-Continuous-Values)
 - get_x(time)
 - get_y(time)
-### Plotting
+### [Plotting](/Plotting-Continuous-Simulations)
 - set_plot_points(points)
 - plot([start_time,end_time])
 - plot_x([start_time,end_time])
