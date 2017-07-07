@@ -42,6 +42,14 @@ to set the output n x n0 matrix of a continuous simulation.
 
 - **C**, the output n x n0 matrix of a continuous simulation.
 
+## `simulate_cont.setx0(x0)`
+
+to set the initial value of a continuous simulation.
+
+### Parameters
+
+- **x0**, the initial n dimensional vector of a continuous simulation.
+
 ## `st.random_mat(a,b)`
 
 to generate a random a x b matrix.
