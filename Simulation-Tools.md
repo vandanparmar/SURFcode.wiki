@@ -30,7 +30,7 @@ Current dependencies:
 - get_y
 - get_C_dim
 ### [Plotting and Saving](https://github.com/vandanparmar/SURFcode/wiki/Plotting-and-Saving-Continuous-Simulations)
-- set_plot_points(
+- set_plot_points
 - plot
 - plot_x
 - plot_y
