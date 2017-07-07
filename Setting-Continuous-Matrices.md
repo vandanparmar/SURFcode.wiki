@@ -1,4 +1,4 @@
-## `simulate_cont.setABC(A,C=None,B=None)`
+### `simulate_cont.setABC(A,C=None,B=None)`
 
 to set the 3 matrices of a `simulate_cont` object.
 ### Parameters
@@ -18,7 +18,7 @@ Setting `A` with no given `C` sets `C` to n x n identity.
     C = np.array([[4,5]])
     example.setABC(A,C)
 
-## `simulate_cont.setA(A)`
+### `simulate_cont.setA(A)`
 
 to set the principal n x n matrix of a continuous simulation.
 
@@ -26,7 +26,7 @@ to set the principal n x n matrix of a continuous simulation.
 
 - **A**, the principal n x n matrix of a continuous simulation.
 
-## `simulate_cont.setB(B)`
+### `simulate_cont.setB(B)`
 
 to set the input n x nu matrix of a continuous simulation.
 
@@ -34,7 +34,7 @@ to set the input n x nu matrix of a continuous simulation.
 
 - **B**, the input n x nu matrix of a continuous simulation.
 
-## `simulate_cont.setC(C)`
+### `simulate_cont.setC(C)`
 
 to set the output n x n0 matrix of a continuous simulation.
 
@@ -42,7 +42,7 @@ to set the output n x n0 matrix of a continuous simulation.
 
 - **C**, the output n x n0 matrix of a continuous simulation.
 
-## `simulate_cont.setx0(x0)`
+### `simulate_cont.setx0(x0)`
 
 to set the initial value of a continuous simulation.
 
@@ -50,7 +50,7 @@ to set the initial value of a continuous simulation.
 
 - **x0**, the initial n dimensional vector of a continuous simulation.
 
-## `st.random_mat(a,b)`
+### `st.random_mat(a,b)`
 
 to generate a random a x b matrix.
 
@@ -59,7 +59,7 @@ to generate a random a x b matrix.
 - **a**, first dimension of generated matrix.
 - **b**, second dimension of generated matrix.
 
-## `st.random_nsd(n)`
+### `st.random_nsd(n)`
 
 to generate a random n x n negative semi-definite matrix.
 
