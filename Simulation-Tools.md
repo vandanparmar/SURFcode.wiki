@@ -14,9 +14,9 @@ Current dependencies:
 
 ## Continuous Simulation
 
-### [Initialise](/Initialise-Continuous)
+### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Continuous)
 - _st.simulate_cont_
-### [Setting matrices](/Setting-Continuous-Matrices)
+### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
 - setABC(A,C,B)
 - setA(A)
 - setB(B)
@@ -25,10 +25,10 @@ Current dependencies:
 - _st.random_mat(a,b)_
 - _st.random_nsd(n)_
 
-### [Getting Values](/Getting-Continuous-Values)
+### [Getting Values](https://github.com/vandanparmar/SURFcode/wiki/Getting-Continuous-Values)
 - get_x(time)
 - get_y(time)
-### [Plotting](/Plotting-Continuous-Simulations)
+### [Plotting](https://github.com/vandanparmar/SURFcode/wiki/Plotting-Continuous-Simulations)
 - set_plot_points(points)
 - plot([start_time,end_time])
 - plot_x([start_time,end_time])
