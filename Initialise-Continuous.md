@@ -1,4 +1,4 @@
-`st.simulate_continuous.__init__(n=None,n0=None,nu=None)`
+`st.simulate_cont.__init__(n=None,n0=None,nu=None)`
 
 To initialise a continuous simulation object.
 ### Parameters
