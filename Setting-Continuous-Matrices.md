@@ -1,4 +1,4 @@
-`simulate_cont.setABC(A,C=None,B=None)`
+## `simulate_cont.setABC(A,C=None,B=None)`
 
 to set the 3 matrices of a `simulate_cont` object.
 ### Parameters
