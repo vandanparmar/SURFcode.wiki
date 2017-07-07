@@ -28,6 +28,7 @@ Current dependencies:
 ### [Getting Values](https://github.com/vandanparmar/SURFcode/wiki/Getting-Continuous-Values)
 - get_x(time)
 - get_y(time)
+- get_C_dim()
 ### [Plotting](https://github.com/vandanparmar/SURFcode/wiki/Plotting-Continuous-Simulations)
 - set_plot_points(points)
 - plot([start_time,end_time])
