@@ -1,5 +1,7 @@
-    example.setABC(A,C,B)
-to set A, C and B respectively. B and C are optional.
+`simulate_cont.setABC(A,C=None,B=None)`
+to set the 3 matrices of a `simulate_cont` object.
+
+
 
 To set any of the three individually,
  
