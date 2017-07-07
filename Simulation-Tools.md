@@ -29,7 +29,7 @@ Current dependencies:
 - get_x(time)
 - get_y(time)
 - get_C_dim()
-### [Plotting](https://github.com/vandanparmar/SURFcode/wiki/Plotting-Continuous-Simulations)
+### [Plotting and Saving](https://github.com/vandanparmar/SURFcode/wiki/Plotting-and-Saving-Continuous-Simulations)
 - set_plot_points(points)
 - plot([start_time,end_time])
 - plot_x([start_time,end_time])
