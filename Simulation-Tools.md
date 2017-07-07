@@ -14,25 +14,25 @@ Current dependencies:
 
 ## Continuous Simulation
 
-### Initialise
+### [Initialise](/Initialise-Continuous)
+- _st.simulate_cont_
 ### Setting matrices
-    example.setABC(A,C,B)
-    example.setA(A)
-    example.setB(B)
-    example.setC(C)
-    st.random_mat(a,b)
-    st.random_nsd(n)
-### Setting initial conditions
-    example.setx0([x0_1,x0_2,...,x0_n])
+- setABC(A,C,B)
+- setA(A)
+- setB(B)
+- setC(C)
+- setx0(x0)
+- _st.random_mat(a,b)_
+- _st.random_nsd(n)_
 
 ### Getting values
-    example.get_x(time)
-    example.get_y(time)
+- get_x(time)
+- get_y(time)
 ### Plotting
-    example.set_plot_points(points)
-    example.plot([start_time,end_time])
-    example.plot_x([start_time,end_time])
-    example.plot_y([start_time,end_time])
+- set_plot_points(points)
+- plot([start_time,end_time])
+- plot_x([start_time,end_time])
+- plot_y([start_time,end_time])
 ## Discrete Simulation
 
 ### Initialise
