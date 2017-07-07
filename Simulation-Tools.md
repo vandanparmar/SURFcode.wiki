@@ -15,7 +15,7 @@ Current dependencies:
 ## Continuous Simulation
 
 ### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Continuous)
-- _st.simulate_cont_
+- _st.simulate_disc_
 ### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
 - setABC
 - setA
@@ -38,24 +38,25 @@ Current dependencies:
 - save_output
 ## Discrete Simulation
 
-### Initialise
-    example = st.simulate_disc(n,n0,nu)
-### Setting matrices
-    example.setABC(A,C,B)
-    example.setA(A)
-    example.setB(B)
-    example.setC(C)
-    st.random_mat(a,b)
-    st.random_unit(n)
-### Setting initial conditions
-    example.setx0([x0_1,x0_2,...,x0_n])
+### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Continuous)
+- _st.simulate_cont_
+### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
+- setABC
+- setA
+- setB
+- setC
+- setx0
+- _st.random_mat_
+- _st.random_nsd_
 
-### Getting values    
-    example.get_x(k)
-    example.get_y(k)
-### Plotting
-    example.plot([start_k,end_k])
-    example.plot_x([start_k,end_k])
-    example.plot_y([start_k,end_k])
-
- 
+### [Getting Values](https://github.com/vandanparmar/SURFcode/wiki/Getting-Continuous-Values)
+- get_x
+- get_y
+- get_C_dim
+### [Plotting and Saving](https://github.com/vandanparmar/SURFcode/wiki/Plotting-and-Saving-Continuous-Simulations)
+- set_plot_points
+- plot
+- plot_x
+- plot_y
+- save_state
+- save_output
