@@ -16,7 +16,7 @@ Current dependencies:
 
 ### [Initialise](Initialise-Continuous)
 - _st.simulate_cont_
-### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
+### [Setting matrices](Setting-Continuous-Matrices)
 - setABC
 - setA
 - setB
@@ -25,11 +25,11 @@ Current dependencies:
 - _st.random_mat_
 - _st.random_nsd_
 
-### [Getting Values](https://github.com/vandanparmar/SURFcode/wiki/Getting-Continuous-Values)
+### [Getting Values](Getting-Continuous-Values)
 - get_x
 - get_y
 - get_C_dim
-### [Plotting and Saving](https://github.com/vandanparmar/SURFcode/wiki/Plotting-and-Saving-Continuous-Simulations)
+### [Plotting and Saving](Plotting-and-Saving-Continuous-Simulations)
 - set_plot_points
 - plot
 - plot_x
@@ -38,9 +38,9 @@ Current dependencies:
 - save_output
 ## Discrete Simulation
 
-### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Discrete)
+### [Initialise](Initialise-Discrete)
 - _st.simulate_disc_
-### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Discrete-Matrices)
+### [Setting matrices](Setting-Discrete-Matrices)
 - setABC
 - setA
 - setB
@@ -49,11 +49,11 @@ Current dependencies:
 - _st.random_mat_
 - _st.random_unit_
 
-### [Getting Values](https://github.com/vandanparmar/SURFcode/wiki/Getting-Discrete-Values)
+### [Getting Values](Getting-Discrete-Values)
 - get_x
 - get_y
 - get_C_dim
-### [Plotting and Saving](https://github.com/vandanparmar/SURFcode/wiki/Plotting-and-Saving-Discrete-Simulations)
+### [Plotting and Saving](Plotting-and-Saving-Discrete-Simulations)
 - plot
 - plot_x
 - plot_y
