@@ -1,5 +1,3 @@
-x_0
-
 Tools for carrying out [continuous](#continuous-simulation) and [discrete](#discrete-simulation) simulations.
 
 To utilise, in a new python file, start with,
