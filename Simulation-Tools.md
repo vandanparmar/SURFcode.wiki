@@ -15,7 +15,7 @@ Current dependencies:
 ## Continuous Simulation
 
 ### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Continuous)
-- _st.simulate_disc_
+- _st.simulate_cont_
 ### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
 - setABC
 - setA
@@ -39,7 +39,7 @@ Current dependencies:
 ## Discrete Simulation
 
 ### [Initialise](https://github.com/vandanparmar/SURFcode/wiki/Initialise-Discrete)
-- _st.simulate_cont_
+- _st.simulate_disc_
 ### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Discrete-Matrices)
 - setABC
 - setA
