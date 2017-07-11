@@ -14,7 +14,7 @@ Current dependencies:
 
 ## Continuous Simulation
 
-### [Initialise](wiki/Initialise-Continuous)
+### [Initialise](/Initialise-Continuous)
 - _st.simulate_cont_
 ### [Setting matrices](https://github.com/vandanparmar/SURFcode/wiki/Setting-Continuous-Matrices)
 - setABC
