@@ -1,4 +1,4 @@
-$$ x_0 $$
+$ x_0 $
 
 Tools for carrying out [continuous](#continuous-simulation) and [discrete](#discrete-simulation) simulations.
 
